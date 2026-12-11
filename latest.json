@@ -1,15 +1,11 @@
 {
   "serie": "SF43718",
   "fuente": "Banco de México (SIE)",
-  "fecha": "09/12/2026",
-  "fix": 19.759,
-  "variacion_pct": -0.7873,
-  "actualizado_utc": "2026-12-10T09:06:31",
+  "fecha": "10/12/2026",
+  "fix": 19.8703,
+  "variacion_pct": 0.5633,
+  "actualizado_utc": "2026-12-11T10:42:47",
   "historial": [
-    {
-      "fecha": "26/10/2026",
-      "fix": 18.5798
-    },
     {
       "fecha": "27/10/2026",
       "fix": 18.6525
@@ -125,6 +121,10 @@
     {
       "fecha": "09/12/2026",
       "fix": 19.759
+    },
+    {
+      "fecha": "10/12/2026",
+      "fix": 19.8703
     }
   ]
 }
